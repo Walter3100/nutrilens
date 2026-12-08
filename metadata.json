@@ -1,0 +1,6 @@
+{
+  "name": "NutriLens AI",
+  "description": "Smart AI Nutrition and Camera Food Scanner App for Weight Loss",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
