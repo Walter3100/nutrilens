@@ -1,6 +1,6 @@
 import { GoogleGenAI, Type } from '@google/genai';
 
-const MODELS_TO_TRY = ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite', 'gemini-2.5-flash'];
+const MODELS_TO_TRY = ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 function isTemporaryOverload(err: any): boolean {
